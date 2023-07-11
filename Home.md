@@ -1,4 +1,5 @@
-# Willkommen zu Continental Gate Metrics Wiki.
+# Home
+##  Willkommen zu Continental Gate Metrics Wiki.
 
 ***
 
