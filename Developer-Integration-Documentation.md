@@ -508,9 +508,20 @@
       }
     }
   }
-}```
+}
+```
 
 
 ***
 
 # Examples
+`
+curl -X 'GET' \
+  'https://localhost:7194/api/FahrzeugAbfrage/Buchung/ByDriver/ausweis' \
+  -H 'accept: text/plain'
+`
+`
+curl -X 'GET' \
+  'https://localhost:7194/api/FahrzeugAbfrage/CountBetween/location?start=2023-01-01%2000%3A00%3A00&end=2023-01-10%2023%3A59%3A59' \
+  -H 'accept: text/plain'
+`
