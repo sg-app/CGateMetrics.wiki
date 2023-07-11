@@ -1,4 +1,4 @@
-# Mögliche Endpoints:
+# Endpoints
 * /api/FahrzeugAbfrage/Buchung/ByDriver/{ausweisnummer}
 * /api/FahrzeugAbfrage/CountBetween/{location}
 * /api/FahrzeugAbfrage/Overloaded
